@@ -32,6 +32,8 @@ Index
 
 [Inline_HTML](#Inline_HTML)
 
+[Using_Emojis](#Using_Emojis)
+
 [Ignoring_Markdown_Formatting](#Ignoring_Markdown_Formatting)
 
 Headers
@@ -374,6 +376,22 @@ Markdown | Less | Pretty
 --- | --- | ---
 *Still* | `renders` | **nicely**
 1 | 2 | 3
+
+[Index](#Index)
+
+Using_Emojis
+------
+
+Using emoji
+You can add emoji to your writing by typing `:EMOJICODE:`.
+
+`@octocat :+1: This PR looks great - it's ready to merge! :shipit:`
+
+@octocat :+1: This PR looks great - it's ready to merge! :shipit:
+
+Typing `:` will bring up a list of suggested emoji. The list will filter as you type, so once you find the emoji you're looking for, press Tab or Enter to complete the highlighted result.
+
+For a full list of available emoji and codes, check out [emoji-cheat-sheet.com.](http://emoji-cheat-sheet.com/)
 
 [Index](#Index)
 
