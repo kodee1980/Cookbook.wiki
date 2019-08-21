@@ -2,6 +2,17 @@ Welcome to the Cookbook wiki!
 ======
 A list of markdown features
 ------
+This is the basics of using markdown within Github. There is more information available at [GitHub Flavoured Markdown Spec](https://github.github.com/gfm/) and [here in the help files.](#https://help.github.com/en/articles/basic-writing-and-formatting-syntax) For extra information on Tables go to [the help files for tables.](https://help.github.com/en/articles/organizing-information-with-tables)
+
+Other useful sources:
+
+[Creating and highlighting code blocks](https://help.github.com/en/articles/creating-and-highlighting-code-blocks)
+
+[Autolinked references and URLs](https://help.github.com/en/articles/autolinked-references-and-urls)
+
+[Working with saved replies](https://help.github.com/en/articles/working-with-saved-replies)
+
+[Guide to Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
 
 Index
 ------
