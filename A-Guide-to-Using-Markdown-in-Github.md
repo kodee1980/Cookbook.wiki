@@ -1,7 +1,7 @@
 Welcome to the Cookbook wiki! 
 ======
 A list of markdown features
-======
+------
 
 Index
 ------
