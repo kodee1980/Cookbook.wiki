@@ -10,7 +10,13 @@ Index
 
 [Emphasis](#Emphasis)
 
+[Styling_Text](#Styling_Text)
+
 [Lists](#Lists)
+
+[Nested_Lists](#Nested_Lists)
+
+[Task_List](#Task_List)
 
 [Links](#Links)
 
@@ -25,6 +31,8 @@ Index
 [Tables](#Tables)
 
 [Inline_HTML](#Inline_HTML)
+
+[Ignoring_Markdown_Formatting](#Ignoring_Markdown_Formatting)
 
 Headers
 ------
@@ -81,8 +89,24 @@ Strikethrough uses two tildes. ~~Scratch this.~~
 
 [Index](#Index)
 
+Styling_Text
+------
+You can indicate emphasis with bold, italic, or strikethrough text.
+
+
+| Style                  |    Syntax      |   Example                        |    Output                      |
+|:----------------------:|:--------------:|:--------------------------------:|:------------------------------:|
+| Bold                   | ** ** or __ __ | \**Bold Text\**                  |**Bold Text**                   |
+| Italic                 |   * * or _ _   | \*Italic Text\*                  |*Italic Text*                   |  
+| Strikethrough          |    ~~ ~~       | \~~Strikethrough\~~              |~~Strikethrough~~               |  
+| Bold and Nested Italic | ** ** and _ _  | \**Is \_extemely\_ important\**  |**This is _extemely_ important**|
+| All Bold and Italic    |   *** ***      | \***This is bold and italic\***  |***This is bold and italic***   |
+
+[Index](#Index)
+
 Lists
 ------
+```
 1. First ordered list item
 2. Another item
   * Unordered sub-list. 
@@ -111,9 +135,47 @@ Lists
 
 [Index](#Index)
 
+Nested_Lists
+------
+You can create a nested list by indenting one or more list items below another item.
+
+To create a nested list using the web editor on GitHub or a text editor that uses a monospaced font, like Atom, you can align your list visually. Type space characters in front of your nested list item, until the list marker character (- or *) lies directly below the first character of the text in the item above it.
+
+```
+1. First list item
+    - First nested list item
+    - Second nested list item
+```
+1. First list item
+    - First nested list item
+    - Second nested list item
+
+1. First list item
+    - First nested list item
+        - Second nested list item
+
+[Index](#Index)
+
+Task_List
+------
+To create a task list, preface list items with a regular space character followed by `[ ]`. To mark a task as complete, use `[x]`.
+
+```
+- [x] Finish my changes
+- [ ] Push my commits to GitHub
+- [ ] Open a pull request
+```
+
+- [x] Finish my changes
+- [ ] Push my commits to GitHub
+- [ ] Open a pull request
+
+[Index](#Index)
+
 Links
 ------
 There is two way to create links:
+
 ```
 [I'm an inline-style link](https://www.google.com)
 
@@ -132,8 +194,8 @@ Some text to show that the reference links can follow later.
 [arbitrary case-insensitive reference text]: https://www.mozilla.org
 [1]: http://slashdot.org
 [link text itself]: http://www.reddit.com
-
 ```
+
 [I'm an inline-style link](https://www.google.com)
 
 [I'm a reference-style link][Arbitrary case-insensitive reference text]
@@ -335,3 +397,18 @@ You can also use raw HTML in your Markdown, and it'll mostly work pretty well.
   <dt>Markdown in HTML</dt>
   <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
 </dl>
+
+[Index](#Index)
+
+Ignoring_Markdown_Formatting
+------
+
+You can tell GitHub to ignore (or escape) Markdown formatting by using `\` before the Markdown character.
+
+```
+Let's rename \*our-new-project\* to \*our-old-project\*
+```
+
+Let's rename \*our-new-project\* to \*our-old-project\*.
+
+[Index](#Index)
