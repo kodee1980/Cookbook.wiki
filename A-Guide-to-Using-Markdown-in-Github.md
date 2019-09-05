@@ -23,6 +23,8 @@ Index
 
 [Styling_Text](#Styling_Text)
 
+[Linebreak](#Linebreak)
+
 [Lists](#Lists)
 
 [Nested_Lists](#Nested_Lists)
@@ -114,6 +116,45 @@ You can indicate emphasis with bold, italic, or strikethrough text.
 | Strikethrough          |    ~~ ~~       | \~~Strikethrough\~~              |~~Strikethrough~~               |  
 | Bold and Nested Italic | ** ** and _ _  | \**Is \_extemely\_ important\**  |**This is _extemely_ important**|
 | All Bold and Italic    |   *** ***      | \***This is bold and italic\***  |***This is bold and italic***   |
+
+[Index](#Index)
+
+Linebreak
+------
+To create a `Linebreak` there are several methods that can be used. These are:
+```
+Hello  <--Double Space at the end of the line
+World
+```
+Hello  
+World
+
+```
+Hello<--No space = no linebreak even though they are on seperate lines in the code
+World
+```
+Hello
+World
+```
+Hello <br/>
+World
+```
+Hello <br/>
+World
+```
+Hello\ <-- the backslash must be the last character
+World
+```
+Hello\
+World
+```
+Hello
+      <----leave a blank line between the two however this leaves a blank line within the markdown also
+World
+```
+Hello
+
+World
 
 [Index](#Index)
 
