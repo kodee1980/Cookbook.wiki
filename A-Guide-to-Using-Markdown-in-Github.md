@@ -2,7 +2,8 @@ Welcome to the Cookbook wiki!
 ======
 A list of markdown features
 ------
-This is the basics of using markdown within Github. There is more information available at [GitHub Flavoured Markdown Spec](https://github.github.com/gfm/) and [here in the help files.](#https://help.github.com/en/articles/basic-writing-and-formatting-syntax) For extra information on Tables go to [the help files for tables.](https://help.github.com/en/articles/organizing-information-with-tables)
+This is the basics of using markdown within Github. There is more information available at [GitHub Flavoured Markdown Spec](https://github.github.com/gfm/) and [here in the help files](#https://help.github.com/en/articles/basic-writing-and-formatting-syntax) also [here is an extensive guide](https://www.markdownguide.org/basic-syntax/).  
+For extra information on Tables go to [the help files for tables.](https://help.github.com/en/articles/organizing-information-with-tables)
 
 Other useful sources:
 
